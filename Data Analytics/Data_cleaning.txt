@@ -1,0 +1,7 @@
+Data cleaning is the process of identifying and correcting
+errors in a dataset to improve data qyality.
+Data cleaning steps
+1. checked the dataset for missing values
+2. Remove duplicate records
+3. checked data type of all colums
+4. standardized colums names.

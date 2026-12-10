@@ -1,0 +1,3 @@
+exploratry data analysis (EDA) is the prosess  
+of analyzing data to understand,trend , relationships and useful
+insights
